@@ -1,2 +1,2 @@
 # StatMe-docs
-Legal Documeents for StatMe
+Legal Documents for StatMe
